@@ -1,34 +1,43 @@
-# 🛍️ E-Commerce Storefront
+# 🛒 E-Commerce Storefront
 
-A modern and responsive **MERN E-Commerce Storefront** built with **React.js**, **Material UI**, **Context API**, and **React Router**. The application provides a seamless online shopping experience with authentication, product browsing, wishlist, cart management, checkout, order history, and a dedicated admin dashboard.
-
-> **Frontend Repository** of the MERN E-Commerce application.
+A modern and responsive **MERN E-Commerce Storefront** developed using **React.js**, **Material UI**, **Context API**, and **React Router DOM**. The application provides a seamless online shopping experience with user authentication, product browsing, wishlist management, shopping cart, secure checkout, payment integration, order management, and an admin dashboard.
 
 ---
 
-## 🚀 Live Demo
+# Internship Details
 
-🔗 https://e-shopit.vercel.app/
+| Field | Details |
+|-------|---------|
+| **Intern ID** | **CITS3144** |
+| **Intern Name** | **Yug Thakral** |
+| **Project Name** | **E-Commerce Storefront** |
+| **Domain** | MERN Stack Web Development |
+| **Organization** | CodTech IT Solutions Pvt. Ltd. |
+| **Duration** | **6 Weeks** |
+| **Internship Period** | 03 June 2026 – 15 July 2026 |
+| **Project Scope** | Design and develop a full-stack e-commerce storefront featuring authentication, product management, wishlist, shopping cart, payment integration, order management, reviews, and an admin dashboard with a responsive user interface. |
 
 ---
 
-# ✨ Features
+# 🚀 Features
 
-## 👤 Customer Features
+## User Features
 
-- 🔐 JWT Authentication (Login & Signup)
-- 🔑 Forgot & Reset Password
-- 🛍 Browse Products by Categories
-- 🔍 Product Search
-- 📄 Product Details
-- ⭐ Product Reviews
-- ❤️ Wishlist
-- 🛒 Shopping Cart
-- 💳 Secure Checkout
-- 💰 Payment Gateway Integration
-- 📦 Order History
-- 👤 Profile Management
-- 📱 Fully Responsive Design
+- JWT Authentication
+- Login & Signup
+- Forgot Password / Reset Password
+- Product Listing
+- Category Browsing
+- Product Search
+- Product Details
+- Product Reviews
+- Shopping Cart
+- Wishlist
+- Secure Checkout
+- Payment Gateway Integration
+- Previous Orders
+- User Profile
+- Responsive Design
 
 ---
 
@@ -36,23 +45,23 @@ A modern and responsive **MERN E-Commerce Storefront** built with **React.js**, 
 
 - Add products to wishlist
 - Remove products from wishlist
-- Dedicated wishlist page
+- Dedicated Wishlist page
 - Wishlist badge in navbar
-- Backend API integration
+- Backend persistence
 - Duplicate prevention
 - Login-protected actions
 - Empty wishlist state
 
 ---
 
-## 🛠️ Admin Panel
+## 🛠 Admin Features
 
 - Dashboard
 - Product Management
 - User Management
 - Order Management
-- Review Management
 - Wishlist Management
+- Review Management
 - Sales Statistics
 
 ---
@@ -62,14 +71,12 @@ A modern and responsive **MERN E-Commerce Storefront** built with **React.js**, 
 ### Frontend
 
 - React.js
-- React Router DOM
 - Material UI
+- React Router DOM
 - Context API
 - Axios
 - React Toastify
 - React Icons
-- Recharts
-- Styled Components
 
 ### Backend
 
@@ -80,11 +87,30 @@ A modern and responsive **MERN E-Commerce Storefront** built with **React.js**, 
 
 ---
 
+# 📸 Screenshots
+
+## Home Page
+
+![Home](screenshots/home.png)
+
+---
+
+## Categories
+
+![Categories](screenshots/categories.png)
+
+---
+
+## User Registration
+
+![Signup](screenshots/signup.png)
+
+---
+
 # 📁 Project Structure
 
 ```text
 src/
-│
 ├── Admin/
 ├── Assets/
 ├── Auth/
@@ -101,26 +127,6 @@ src/
 
 ---
 
-# 📸 Screenshots
-
-## 🏠 Home Page
-
-![Home](screenshots/home.png)
-
----
-
-## 📂 Categories
-
-![Categories](screenshots/categories.png)
-
----
-
-## 👤 User Registration
-
-![Signup](screenshots/signup.png)
-
----
-
 # ⚙️ Installation
 
 Clone the repository
@@ -129,7 +135,7 @@ Clone the repository
 git clone https://github.com/Yug912/E-Commerce-Storefront.git
 ```
 
-Move into the project
+Navigate to project
 
 ```bash
 cd E-Commerce-Storefront
@@ -141,13 +147,13 @@ Install dependencies
 npm install
 ```
 
-Start the development server
+Run the application
 
 ```bash
 npm start
 ```
 
-Application runs at
+Application runs on
 
 ```
 http://localhost:3000
@@ -155,9 +161,9 @@ http://localhost:3000
 
 ---
 
-# 🔧 Environment Variables
+# Environment Variables
 
-Create a `.env` file in the root directory.
+Create a `.env` file and configure:
 
 ```env
 REACT_APP_GET_WISHLIST=
@@ -175,7 +181,7 @@ REACT_APP_PRODUCT_TYPE_CATEGORY_=
 
 ---
 
-# 📦 Build
+# Build
 
 ```bash
 npm run build
@@ -183,64 +189,19 @@ npm run build
 
 ---
 
-# ✅ Current Features
-
-- User Authentication
-- Product Browsing
-- Product Search
-- Product Details
-- Reviews & Ratings
-- Shopping Cart
-- Wishlist
-- Secure Checkout
-- Payment Integration
-- Previous Orders
-- User Profile
-- Admin Dashboard
-- Responsive UI
-
----
-
-# 🚀 Future Enhancements
+# Future Improvements
 
 - Product Comparison
 - Order Tracking
-- Advanced Analytics Dashboard
+- Admin Analytics Dashboard
 - Progressive Web App (PWA)
-- Coupon & Discount System
 - Dark Mode
+- Coupon & Discount System
 - AI Product Recommendations
 
 ---
 
-# 🤝 Contributing
-
-Contributions are welcome!
-
-1. Fork the repository
-2. Create your feature branch
-
-```bash
-git checkout -b feature-name
-```
-
-3. Commit your changes
-
-```bash
-git commit -m "Add new feature"
-```
-
-4. Push your branch
-
-```bash
-git push origin feature-name
-```
-
-5. Open a Pull Request
-
----
-
-# 👨‍💻 Author
+# Author
 
 **Yug Thakral**
 
@@ -249,6 +210,4 @@ git push origin feature-name
 
 ---
 
-## ⭐ Support
-
-If you found this project helpful, please consider giving it a **⭐ Star** on GitHub!
+⭐ If you found this project helpful, consider giving it a **Star** on GitHub.
